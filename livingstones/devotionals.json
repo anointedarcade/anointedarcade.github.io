@@ -1,0 +1,273 @@
+{
+    "_readme": "Daily devotionals. rotationStart (yyyy-MM-dd) is Day 1: set it to the launch date so the rest days land on days 7, 14, 21 and 28. Undated entries rotate in order, one per day, then wrap. Set an entry's 'date' to pin it: 'yyyy-MM-dd' for one day (Easter 2027), 'MM-dd' for that day every year (12-25). Optional 'verseTextWeb': the World English Bible text of the verse. The game also downloads this file from DevotionalLibrary.OnlineUrl, so new months go live without an app update; check it first with Living Stones > Devotionals > Check and Export (Docs/Launch/Devotionals_Updating.md). Style: speak to the reader ('you'), plain enough for every age, explain the verse's meaning rather than quoting its wording (so it suits KJV or WEB). reading: about 150-250 words. prayer: a short closing prayer. Each reading is drawn from the BibleHub commentaries; see Docs/Daily_Devotionals.md. Check verse texts against a printed KJV before launch.",
+    "rotationStart": "2026-12-01",
+    "devotionals": [
+        {
+            "date": "12-24",
+            "title": "Good News for Everyone",
+            "verseText": "And the angel said unto them, Fear not: for, behold, I bring you good tidings of great joy, which shall be to all people. For unto you is born this day in the city of David a Saviour, which is Christ the Lord.",
+            "verseTextWeb": "The angel said to them, Don’t be afraid, for behold, I bring you good news of great joy which will be to all the people. For there is born to you today, in David’s city, a Savior, who is Christ the Lord.",
+            "verseReference": "Luke 2:10–11",
+            "reading": "On the night Jesus was born, the first people to hear the news were shepherds working the night shift outside Bethlehem. They weren't important people, and most folks didn't think much of them at all. Yet God sent an angel to them first, and the angel began by telling them not to be afraid.\n\nThe news was good, and it was for everyone. A Savior had been born: the promised King from David's family, the Lord Himself. God didn't send the news to a palace. He sent it to a field, to ordinary people doing ordinary work in the dark.\n\nThat tells you something about how God sees you. You don't have to be impressive to be invited. The good news of Jesus is for the tired, the overlooked and the afraid, as much as anyone. Tonight, as you remember His birth, hear the angel's message as if it were spoken to you. Don't be afraid. A Savior has been born, and He came for you.",
+            "prayer": "Lord Jesus, thank You for coming for ordinary people like me. Take away my fear tonight, and fill my heart with the joy of Your birth."
+        },
+        {
+            "date": "12-25",
+            "title": "The Child Who Is King",
+            "verseText": "For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace.",
+            "verseTextWeb": "For to us a child is born. To us a son is given; and the government will be on his shoulders. His name will be called Wonderful, Counselor, Mighty God, Everlasting Father, Prince of Peace.",
+            "verseReference": "Isaiah 9:6",
+            "reading": "Hundreds of years before Bethlehem, the prophet Isaiah looked ahead to a child who would be born for us, and he gave that child four great names. He would be a wonderful Counselor, wiser than any king. He would be the mighty God, God Himself come close. He would be an everlasting Father, caring for His people forever. And He would be the Prince of Peace, the one who makes things right between us and God, and between people too.\n\nChristmas is the day we celebrate that promise coming true. The baby in the manger is the King Isaiah saw. He didn't arrive with an army. He came small and quiet, so that no one would be too afraid to come near.\n\nWhatever today holds for you, a full table or an empty chair, a happy house or a hard one, this child came for you. You can bring Him your questions, your worries and your hopes. He is wise enough, strong enough and kind enough to carry them all.",
+            "prayer": "Jesus, wonderful Counselor and Prince of Peace, thank You for coming to us. Be the King of my heart today and every day."
+        },
+        {
+            "date": "01-01",
+            "title": "New Every Morning",
+            "verseText": "It is of the LORD'S mercies that we are not consumed, because his compassions fail not. They are new every morning: great is thy faithfulness.",
+            "verseTextWeb": "It is because of Yahweh’s loving kindnesses that we are not consumed, because his compassion doesn’t fail. They are new every morning. Great is your faithfulness.",
+            "verseReference": "Lamentations 3:22–23",
+            "reading": "Lamentations was written after Jerusalem had been destroyed. The writer had lost almost everything, and much of his book is full of tears. Yet right in the middle of his sorrow, he remembers something that gives him hope: God's love never runs out, and His mercy starts fresh every single morning.\n\nThat is a good word for the first day of a new year. Maybe last year held things you would rather forget: mistakes you made, losses you carried, or prayers that still feel unanswered. God does not ask you to pretend those things didn't happen. He offers you something better, a new start every day, built on His faithfulness and not on yours.\n\nYou don't need a perfect year to begin with God. You only need today, and His mercy for today is already waiting. Each morning this year, before the day gets busy, remember that His love is still here and His kindness is new. He is faithful.",
+            "prayer": "Faithful God, thank You for a new year and a new morning. Help me start each day remembering that Your mercy is fresh for me."
+        },
+        {
+            "date": "",
+            "title": "Called to Be a Blessing",
+            "verseText": "And I will make of thee a great nation, and I will bless thee, and make thy name great; and thou shalt be a blessing:",
+            "verseReference": "Genesis 12:2",
+            "reading": "God called Abram to leave his home, his family and everything familiar, and go to a land God would show him. With the call came a promise: God would bless Abram, make his family into a great nation, and make him a blessing to others.\n\nNotice the order. God blesses first. Abram did not earn this promise; God gave it freely. But the blessing was never meant to stop with Abram. Through his family, blessing would flow out to the whole world. Many years later it came most fully through one of Abram's descendants, Jesus, who brings God's blessing to every nation.\n\nGod works the same way with you. Everything good you have, from your breath to His forgiveness, is a gift. And God gives it so it can flow through you to others. A kind word, a shared meal, a prayer for a friend: these are small ways the blessing keeps moving.\n\nYou don't have to be important or famous to be a blessing. Abram was just one man who trusted God. Today, ask God to show you one person you can bless.",
+            "prayer": "Father, thank You for every blessing You have given me. Show me someone I can bless today, and help me pass Your goodness on."
+        },
+        {
+            "date": "",
+            "title": "Going Without a Map",
+            "verseText": "By faith Abraham, when he was called to go out into a place which he should after receive for an inheritance, obeyed; and he went out, not knowing whither he went.",
+            "verseReference": "Hebrews 11:8",
+            "reading": "Hebrews remembers Abraham as a man of faith. When God called him to leave home, he went, even though he didn't know where he was going. He had no map and no plan, only God's word.\n\nThat is what faith often looks like. Faith isn't knowing every step ahead of time. It is trusting the One who does know. Abraham could not see the land God promised, but he could trust the God who promised it.\n\nSometimes you may feel like you're walking into the unknown: a new school, a move, a hard season, or a choice you're not sure about. You might wish God would show you the whole road. Usually He shows you the next step and asks you to trust Him with the rest.\n\nThe Bible calls God's people travelers, on the way to a better home He is preparing. You don't walk alone. The God who called Abraham walks with you and leads you, one step at a time.\n\nWhat step is God asking you to take today?",
+            "prayer": "Lord, when I can't see the road ahead, help me trust You. Give me courage to take the next step You show me."
+        },
+        {
+            "date": "",
+            "title": "Sure of What You Can't See",
+            "verseText": "Now faith is the substance of things hoped for, the evidence of things not seen.",
+            "verseReference": "Hebrews 11:1",
+            "reading": "This verse begins a chapter full of people who trusted God. It tells us what faith is: being sure of what we hope for, and certain of what we cannot see.\n\nFaith isn't pretending or guessing. It rests on someone real. You can't see God's promises come true yet, but you can know that the One who made them always keeps His word. That makes your hope solid ground to stand on.\n\nThe first readers of Hebrews were going through hard times, and some were tempted to give up. The writer reminded them that faith holds steady even when life seems to say the opposite. People like Noah, Abraham and Moses trusted God before they saw how things would turn out.\n\nYou live by faith too. You trust that God loves you, that Jesus is alive, and that God is working even when you can't see it. When your feelings change, God's promises don't.\n\nToday, think of one promise from God you are holding on to. Thank Him that it is as sure as if you could already see it.",
+            "prayer": "God, I believe You keep every promise. When I can't see what You are doing, make my faith strong and steady."
+        },
+        {
+            "date": "",
+            "title": "Strong in Faith",
+            "verseText": "He staggered not at the promise of God through unbelief; but was strong in faith, giving glory to God;",
+            "verseReference": "Romans 4:20",
+            "reading": "Abraham was about a hundred years old, and his wife Sarah had never been able to have children. Yet God promised them a son, and more descendants than the stars. By every normal measure, it was impossible.\n\nPaul says Abraham did not waver. He looked honestly at the facts, his age and Sarah's, and then he looked at God. He was fully convinced that God could do what He had promised. And as he trusted, his faith grew stronger, and he gave glory to God.\n\nThat is the secret of strong faith. It isn't about how strong you feel. It's about how strong God is. Abraham's faith grew because he kept his eyes on God's power and faithfulness, not on his problems.\n\nTrusting God also honors Him. When you believe God will keep His word, you are saying that He is good and true.\n\nIs there something in your life that looks impossible? Tell God about it honestly. Then remember who He is: the God who gave Abraham a son, and who raised Jesus from the dead.",
+            "prayer": "Father, You can do what looks impossible. When I'm tempted to doubt, help me look at You, and let my trust give You glory."
+        },
+        {
+            "date": "",
+            "title": "A Friend of God",
+            "verseText": "And the scripture was fulfilled which saith, Abraham believed God, and it was imputed unto him for righteousness: and he was called the Friend of God.",
+            "verseReference": "James 2:23",
+            "reading": "James reminds us that Abraham believed God, and God counted him as righteous. Then he adds something wonderful: Abraham was called the friend of God.\n\nThink about that. The God who made the stars called a man His friend. Abraham's faith wasn't just words. It showed in what he did. When God asked hard things of him, he obeyed, because he truly trusted God. James teaches that real faith always shows itself in a changed life.\n\nFriendship with God is still possible. Jesus told His followers that He calls them His friends, and He calls you His friend too. A friend of God talks with Him honestly in prayer, trusts Him, and enjoys doing what pleases Him.\n\nYou don't become God's friend by trying to be good enough. It starts with trusting Him, just as Abraham did. Then that trust grows into a life that shows it: kindness, obedience and love.\n\nToday, talk to God the way you would talk to a close friend. He wants to hear from you.",
+            "prayer": "Lord, thank You for wanting to be my friend. Help me trust You, talk with You every day, and live in a way that shows my faith."
+        },
+        {
+            "date": "",
+            "title": "Everything You Need",
+            "verseText": "But my God shall supply all your need according to his riches in glory by Christ Jesus.",
+            "verseReference": "Philippians 4:19",
+            "reading": "Paul was in prison when he wrote this letter. The church in Philippi had sent him a gift to help, and he was deeply thankful. Then he made them a promise: God will supply all their needs, out of His glorious riches in Christ Jesus.\n\nThe Philippians had given generously, even though they weren't rich themselves. Paul assured them they wouldn't lose out. God sees generosity, and He takes care of His people.\n\nNotice how big the supply is. God doesn't give from a small purse. He gives out of His riches, and they never run out. He knows what you need, both the things your body needs and the things your heart and soul need.\n\nThis doesn't mean God gives everything you want. It means He will not fail you. Sometimes He provides in ways you expect, and sometimes in surprising ways, but He always does what is best.\n\nIs there a need you've been worrying about? Bring it to God today, and trust Him as the One who cares for you.",
+            "prayer": "God, You know everything I need. I bring my worries to You and trust You to take care of me."
+        },
+        {
+            "date": "",
+            "title": "God Rested",
+            "verseText": "And on the seventh day God ended his work which he had made; and he rested on the seventh day from all his work which he had made.",
+            "verseReference": "Genesis 2:2",
+            "reading": "After six days of creating the world, God rested on the seventh day. That doesn't mean God was tired. God never gets tired. It means His work of creation was finished and complete, and it was very good.\n\nGod's rest is a picture of a job well done. And He made the seventh day special, a day set apart. Later He gave His people the gift of a weekly day of rest: a day to stop working, to remember Him, and to enjoy what He had made.\n\nYou were made for rest too. It's easy to think you have to keep going all the time, doing more and more. But God invites you to stop, breathe and trust Him. Resting is a way of saying, 'God is in charge, not me.'\n\nRest also points to something greater. Jesus finished the work of saving us on the cross. Because His work is done, you can rest in His love instead of trying to earn it.\n\nToday, take a few quiet minutes to rest with God, and thank Him for His finished work.",
+            "prayer": "Lord, thank You that Your work is finished and good. Teach me to rest in You and trust You with everything."
+        },
+        {
+            "date": "",
+            "title": "Safe in His Shadow",
+            "verseText": "He that dwelleth in the secret place of the most High shall abide under the shadow of the Almighty.",
+            "verseReference": "Psalm 91:1",
+            "reading": "Psalm 91 begins with a beautiful picture: whoever lives close to God, in His secret place, will rest in His shadow.\n\nPicture a mother bird spreading her wings over her chicks when danger comes. Or think of the holy tent where God's presence lived, with golden wings spread over the ark. To be in God's shadow means being close enough to be covered by Him.\n\nThis psalm isn't about visiting God once in a while. It describes a person who stays near Him, who makes God their home. The closer you stay to Him, the safer you are.\n\nBeing in God's shadow doesn't mean nothing hard will ever happen. It means that whatever happens, you are held by the God who is above all things. Nothing can reach you without passing through His care. Jesus Himself trusted the Father's care, even on the way to the cross.\n\nWhen you feel afraid, you can run to God the way a child runs to a parent. Today, tell Him what worries you, and rest under His wings.",
+            "prayer": "Almighty God, You are my safe place. When I'm afraid, help me run to You and rest in Your care."
+        },
+        {
+            "date": "",
+            "title": "God Makes His Home with You",
+            "verseText": "Jesus answered and said unto him, If a man love me, he will keep my words: and my Father will love him, and we will come unto him, and make our abode with him.",
+            "verseReference": "John 14:23",
+            "reading": "On the night before He died, Jesus told His friends something amazing. If anyone loves Him and keeps His words, the Father will love them, and the Father and the Son will come and make their home with them.\n\nGod doesn't just want to visit you. He wants to live with you. In the Old Testament, God's presence lived in the tabernacle and then the temple. Now Jesus promises that God will make His home with those who love Him.\n\nJesus links love and obedience. When you love Him, you want to listen to Him and follow what He says. That isn't how you earn His love; it's how you respond to it. And as you follow Him, you get to know Him more and more.\n\nThink about what it means to have God at home with you: at school, at work, in your room, when you're happy and when you're sad. You are never alone.\n\nToday, welcome God into every part of your day, the way you would welcome a dear friend into your home.",
+            "prayer": "Jesus, I love You. Thank You for making Your home with me. Help me listen to Your words and follow You today."
+        },
+        {
+            "date": "",
+            "title": "God Will Live with Us",
+            "verseText": "And I heard a great voice out of heaven saying, Behold, the tabernacle of God is with men, and he will dwell with them, and they shall be his people, and God himself shall be with them, and be their God.",
+            "verseReference": "Revelation 21:3",
+            "reading": "At the end of the Bible, John sees a vision of a new heaven and a new earth. Then a loud voice announces the best news of all: God's home is now with His people. He will live with them, they will be His people, and God Himself will be with them.\n\nThis is where God's whole story has been heading. In the garden, God walked with Adam and Eve. In the wilderness, He lived among Israel in a tent. In Jesus, God came and lived among us. And one day God will live with His people forever, with nothing to separate us from Him.\n\nThe very next verse says that God will wipe away every tear. There will be no more death, no more crying and no more pain.\n\nWhen life is hard, remember how the story ends. Sadness and sickness will not have the last word. God's people will be with Him, and He will be with them, forever.\n\nToday, let that hope give you strength. The best is still to come.",
+            "prayer": "God, thank You that one day I will live with You forever. When things are hard, fill me with hope for what You have promised."
+        },
+        {
+            "date": "",
+            "title": "A Cheerful Giver",
+            "verseText": "Every man according as he purposeth in his heart, so let him give; not grudgingly, or of necessity: for God loveth a cheerful giver.",
+            "verseReference": "2 Corinthians 9:7",
+            "reading": "Paul was collecting a gift from the churches to help poor believers in Jerusalem. He reminded the church in Corinth how to give: each person should give what they have decided in their heart, not unwillingly or because they feel pushed. God loves a cheerful giver.\n\nWhen God's people built the tabernacle, they gave freely too: gold, cloth, wood and their skills, all from willing hearts. God didn't want gifts given grudgingly. He wanted hearts that were glad to give.\n\nGiving isn't only about money. You can give your time, your help, your kindness and your attention. A cheerful giver is someone who gives because they love God and others, not to show off or because they have to.\n\nWhy can you give cheerfully? Because God has given so much to you. Every good thing you have comes from Him, and most of all He gave His Son. When you understand how generous God is, giving becomes a joy.\n\nToday, think of one way you can give. Decide it in your heart, and give it gladly.",
+            "prayer": "Generous God, thank You for all You have given me. Give me a glad heart that loves to share with others."
+        },
+        {
+            "date": "",
+            "title": "Better Than a Thousand Days",
+            "verseText": "For a day in thy courts is better than a thousand. I had rather be a doorkeeper in the house of my God, than to dwell in the tents of wickedness.",
+            "verseReference": "Psalm 84:10",
+            "reading": "The writer of this psalm loved being near God. He said that one day in God's courts is better than a thousand days anywhere else. He would rather stand at the doorway of God's house than live in comfort among people who ignore God.\n\nIn those days, the doorkeepers had a humble job at the edge of the temple. The psalm writer would happily take the smallest place, as long as it was close to God.\n\nThat's a big statement. It means being with God is worth more than money, fun, popularity or comfort. Those things can be good gifts, but they can't fill your heart the way God can.\n\nToday you don't need to travel to a temple to be near God. Through Jesus, you can come close to Him anywhere: when you pray, when you read His word, and when you worship with His people.\n\nAsk yourself what you value most. Then spend some time with God today, and discover how good it is to be near Him.",
+            "prayer": "Lord, being near You is better than anything else. Help me want You more than anything this world offers."
+        },
+        {
+            "date": "",
+            "title": "Come Close with Confidence",
+            "verseText": "Let us therefore come boldly unto the throne of grace, that we may obtain mercy, and find grace to help in time of need.",
+            "verseReference": "Hebrews 4:16",
+            "reading": "Hebrews tells us that Jesus is our great High Priest. He understands our weaknesses, because He was tempted in every way we are, yet He never sinned. Because of that, we are invited to come boldly to God's throne of grace.\n\nA throne usually feels scary, a place for kings and judges. But this is a throne of grace, where God gives kindness we don't deserve. You don't have to come perfect, and you don't have to earn your way in. You come because Jesus has opened the way.\n\nWhen you come, you receive two things. Mercy: God's forgiveness when you've done wrong. And grace: God's help and strength for whatever you're facing. You receive them right when you need them.\n\nSo you don't need to hide from God or be afraid to pray. You can tell Him everything: your mistakes, your fears and your needs. He listens, He understands, and He helps.\n\nToday, come to God with confidence, and bring Him whatever you need.",
+            "prayer": "Thank You, Jesus, for opening the way to God. I come to You now with my needs. Give me Your mercy and Your help."
+        },
+        {
+            "date": "",
+            "title": "His Presence Goes with You",
+            "verseText": "And he said, My presence shall go with thee, and I will give thee rest.",
+            "verseReference": "Exodus 33:14",
+            "reading": "After Israel worshipped a golden calf, God said He would send an angel to lead them, but He would not go with them Himself. Moses was heartbroken. He prayed and pleaded for God's own presence. And God answered: His presence would go with them, and He would give them rest.\n\nMoses understood something important. The promised land wouldn't mean much without God. What he wanted most wasn't the land. It was God Himself.\n\nGod showed His kindness by listening to Moses and promising to stay with His people, even after they had failed Him. That points us to Jesus, who prays for us, and through whom God promises never to leave us.\n\nNotice what comes with God's presence: rest. When you know God is with you, you don't have to carry everything on your own. You can rest, because He is leading.\n\nIs there something ahead of you that feels too big? You don't face it alone. Today, ask God to go with you, and rest in His promise.",
+            "prayer": "Lord, I don't want to go anywhere without You. Go with me, and give me Your rest."
+        },
+        {
+            "date": "",
+            "title": "Glad to Go to God's House",
+            "verseText": "I was glad when they said unto me, Let us go into the house of the LORD.",
+            "verseReference": "Psalm 122:1",
+            "reading": "This is a song that pilgrims sang on their way to Jerusalem to worship God. The singer remembers how glad they were when friends invited them to go to the house of the Lord together.\n\nImagine the excitement of travelling together, singing as you go, heading toward the place where God's people gathered to worship Him. It wasn't a chore. It was a joy.\n\nToday, God's house isn't one building in one city. God's people, the church, gather all over the world to worship Him. And there is still something special about worshipping together. You sing together, pray together, hear God's word together, and encourage one another.\n\nSome days you may not feel like going. But often the joy comes as you go, as you join others who love God. And your being there encourages them too.\n\nThis song also points ahead to heaven, when all God's people will gather to worship Him together, with joy that never ends.\n\nToday, thank God for His people, and look forward to the next time you can worship with them.",
+            "prayer": "Lord, thank You for Your people. Give me a glad heart to worship You with them."
+        },
+        {
+            "date": "",
+            "title": "The One Thing",
+            "verseText": "One thing have I desired of the LORD, that will I seek after; that I may dwell in the house of the LORD all the days of my life, to behold the beauty of the LORD, and to enquire in his temple.",
+            "verseReference": "Psalm 27:4",
+            "reading": "David had enemies all around him. But in the middle of danger, he wrote that there was one thing he wanted most: to live in the house of the Lord all his life, to see the Lord's beauty, and to seek Him.\n\nOut of all the things David could have asked for, like safety, victory or riches, he asked for God Himself. He knew that being near God was the best and safest place to be.\n\nThe beauty of the Lord means God's goodness, kindness and glory: who He really is. The more you see of God, the more you'll find that He is beautiful, good and worth knowing.\n\nYour life can get crowded with many wants and worries. This verse invites you to put one thing first: knowing God. When He comes first, everything else finds its right place.\n\nYou don't need to live in a temple to do this. You can seek God every day, in prayer, in His word, and by noticing His goodness around you.\n\nToday, make time for the one thing. Seek God, and enjoy Him.",
+            "prayer": "Lord, You are the one thing I need most. Help me seek You every day and see how good You are."
+        },
+        {
+            "date": "",
+            "title": "When God's People Pray",
+            "verseText": "If my people, which are called by my name, shall humble themselves, and pray, and seek my face, and turn from their wicked ways; then will I hear from heaven, and will forgive their sin, and will heal their land.",
+            "verseReference": "2 Chronicles 7:14",
+            "reading": "After Solomon dedicated the temple, God appeared to him at night and answered his prayer. God said that if His people, who belong to Him, would humble themselves, pray, seek Him, and turn from their wrong ways, He would hear them from heaven, forgive their sin and heal their land.\n\nThis promise was first given to Israel. But it shows us what God is like. He is merciful and ready to forgive, and He listens when people turn back to Him.\n\nNotice the four steps. Being humble means admitting you need God. Praying means talking to Him. Seeking His face means wanting Him, not just His help. And turning from wrong means really changing, not just saying sorry.\n\nGod doesn't ask for perfection. He asks for honest hearts. When you turn to Him, you'll find He is already ready to welcome you.\n\nIs there something you need to bring to God today? Be honest with Him. Turn back to Him, and receive His forgiveness.",
+            "prayer": "Merciful God, I humble myself before You. Forgive me where I've gone wrong, and help me turn back to You."
+        },
+        {
+            "date": "",
+            "title": "A Living Gift",
+            "verseText": "I beseech you therefore, brethren, by the mercies of God, that ye present your bodies a living sacrifice, holy, acceptable unto God, which is your reasonable service.",
+            "verseReference": "Romans 12:1",
+            "reading": "For eleven chapters, Paul explains how much God has done for us in Jesus. Then he says: because of God's mercy, offer your whole self to God as a living sacrifice, holy and pleasing to Him. This is true worship.\n\nIn the Old Testament, people brought animals to the altar as sacrifices. But Jesus gave Himself once for all. Now God asks for a different kind of offering: you, alive, given to Him every day.\n\nA living sacrifice means giving God every part of you: your eyes, your words, your hands, your time, your work and your play. Worship isn't only singing at church. It's how you live all week long.\n\nPaul doesn't say try harder or else. He says, because of God's mercy. You give yourself to God because He has already given so much to you. Love answers love.\n\nToday, offer God your day. Ask Him to use your words, your actions and your choices to honor Him.",
+            "prayer": "Merciful God, because You have given me so much, I give myself to You. Use every part of my life today."
+        },
+        {
+            "date": "",
+            "title": "You Belong to God",
+            "verseText": "What? know ye not that your body is the temple of the Holy Ghost which is in you, which ye have of God, and ye are not your own?",
+            "verseReference": "1 Corinthians 6:19",
+            "reading": "Paul reminded the believers in Corinth of something they seemed to have forgotten: their bodies are a temple of the Holy Spirit, who lives in them and comes from God. They don't belong to themselves, because they were bought with a price.\n\nThe price was Jesus Himself, who gave His life to make you His. That means you belong to Him, body and soul. And God's Spirit lives in you, the way God's glory once filled the temple.\n\nThat changes how you see your body. It's not something to be ashamed of, and not something to misuse. It's a holy place where God lives. You can honor God with how you treat it: how you rest, what you put into it, how you use it, and how you keep it pure.\n\nBelonging to God isn't a burden. It's a gift. You are loved, chosen and cared for by the One who paid everything for you.\n\nToday, thank God that you belong to Him, and ask Him to help you honor Him with your body.",
+            "prayer": "Lord Jesus, thank You for buying me with Your own life. I belong to You. Help me honor You with my body."
+        },
+        {
+            "date": "",
+            "title": "He Will Finish What He Started",
+            "verseText": "Being confident of this very thing, that he which hath begun a good work in you will perform it until the day of Jesus Christ:",
+            "verseReference": "Philippians 1:6",
+            "reading": "Paul was sure of something about the believers in Philippi: God, who had begun a good work in them, would keep working until it was finished, on the day Jesus returns.\n\nGod never starts something and leaves it half done. When you come to trust Jesus, God begins changing you from the inside out. He forgives you, gives you new life, and keeps shaping you to be more like Jesus.\n\nSome days you might feel unfinished, like a building with the scaffolding still up. You still make mistakes. You still struggle. That's okay. God isn't done with you yet. He is patient, and He is faithful.\n\nThat doesn't mean you do nothing. God works in you, and you keep following Him: praying, learning and growing. But the success of the work depends on Him, not on you.\n\nThink about the stones in a building. Each one is placed by the builder. In the same way, God is building your life, and He always finishes what He starts.\n\nToday, thank God that He hasn't given up on you.",
+            "prayer": "Faithful God, thank You for the good work You've started in me. Keep shaping me, and help me trust that You will finish it."
+        },
+        {
+            "date": "",
+            "title": "Rest for Your Soul",
+            "verseText": "Take my yoke upon you, and learn of me; for I am meek and lowly in heart: and ye shall find rest unto your souls.",
+            "verseReference": "Matthew 11:29",
+            "reading": "Jesus invites everyone who is tired and weighed down to come to Him. Then He tells them to take His yoke and learn from Him, because He is gentle and humble in heart, and they will find rest for their souls.\n\nA yoke is a wooden frame that joins two animals together so they can pull a load. Back then, people also spoke of a teacher's yoke, meaning his way of life and his teaching. Many religious leaders put heavy burdens on people, with rule after rule. Jesus offers something different.\n\nHis yoke is easy because He is gentle. He doesn't crush you or shout at you. He walks beside you, carries the heavy part, and teaches you His way.\n\nRest for your soul doesn't mean you'll never be busy. It means your heart can be at peace, because you are loved and forgiven, and you don't carry life alone.\n\nAre you tired today, in body or in heart? Come to Jesus. Let Him teach you, and find His rest.",
+            "prayer": "Jesus, I'm coming to You. Thank You for being gentle and humble. Give my soul Your rest."
+        },
+        {
+            "date": "",
+            "title": "Let's Rise Up and Build",
+            "verseText": "Then I told them of the hand of my God which was good upon me; as also the king's words that he had spoken unto me. And they said, Let us rise up and build. So they strengthened their hands for this good work.",
+            "verseReference": "Nehemiah 2:18",
+            "reading": "Jerusalem's walls lay in ruins. Nehemiah, who served the king of Persia, had prayed and asked the king for help, and God had given him favor. Now he stood before the people and told them how God's good hand had been on him. And the people answered that they would rise up and build. They got ready for the good work.\n\nThe walls looked impossible to rebuild. But when the people heard how God had already been at work, their hope came alive. Telling the story of God's faithfulness gave them courage.\n\nThat still happens today. When you share how God has helped you, it encourages others to trust Him too. And big tasks become possible when God's people work together.\n\nMaybe there's something broken in your life, your family or your community. Rebuilding can feel overwhelming. Start where Nehemiah started: with prayer, and with remembering what God has already done.\n\nToday, tell someone one way God has helped you. Your story might be the encouragement they need.",
+            "prayer": "Lord, thank You for Your good hand on my life. Give me courage to build what You've called me to build, together with others."
+        },
+        {
+            "date": "",
+            "title": "A Heart to Work",
+            "verseText": "So built we the wall; and all the wall was joined together unto the half thereof: for the people had a mind to work.",
+            "verseReference": "Nehemiah 4:6",
+            "reading": "As the people rebuilt Jerusalem's walls, their enemies mocked them. They laughed and said the wall was so weak that even a fox could knock it down. But the builders kept going. Soon the whole wall was joined together up to half its height, because the people had a heart to work.\n\nThey didn't stop to argue with the mockers. They prayed, and they kept building. The insults didn't slow them down. If anything, they made them work harder.\n\nWhen you try to do something good, not everyone will cheer you on. Some people might laugh, doubt you, or try to discourage you. That's when you need to remember who you're working for. God sees, and God is with you.\n\nHaving a heart to work means putting your whole self into what God has given you to do, whether it's school, a job, helping at home or serving others. It also means working together, because every builder had a part.\n\nToday, pray about whatever discourages you, and then keep building with your whole heart.",
+            "prayer": "God, when people discourage me, help me keep going. Give me a willing heart to work for You."
+        },
+        {
+            "date": "",
+            "title": "Better Together",
+            "verseText": "Two are better than one; because they have a good reward for their labour.",
+            "verseReference": "Ecclesiastes 4:9",
+            "reading": "The writer of Ecclesiastes noticed a man who worked all the time, all alone, never stopping to ask who it was all for. Then he wrote that two are better than one, because they get a better reward for their work.\n\nThe next verses explain why. If one falls down, the other can help them up. Two can keep each other warm. Together they can stand strong when one alone would be overpowered.\n\nGod didn't make you to do life alone. He gives you family, friends and His people, the church, so you can help each other. Others can encourage you when you're down, give you good advice, and pray with you. And you can do the same for them.\n\nBuilders know the work goes better with others. The walls of Jerusalem were rebuilt by families working side by side. The same is true of God's work today.\n\nIs there someone you've been trying to manage without? Or someone who needs your help? Today, reach out. Be a friend, and let others be friends to you.",
+            "prayer": "Lord, thank You for the people You've put in my life. Help me be a good friend, and help me accept help when I need it."
+        },
+        {
+            "date": "",
+            "title": "Joy That Makes You Strong",
+            "verseText": "Then he said unto them, Go your way, eat the fat, and drink the sweet, and send portions unto them for whom nothing is prepared: for this day is holy unto our Lord: neither be ye sorry; for the joy of the LORD is your strength.",
+            "verseReference": "Nehemiah 8:10",
+            "reading": "When the walls were finished, Ezra read God's law to all the people. As they listened, they understood how far they had fallen short, and they began to cry. But Nehemiah and the leaders told them that this day was holy to the Lord. They shouldn't be sad. They should go and celebrate, and share food with those who had none, because the joy of the Lord was their strength.\n\nIt's right to feel sorry for our sins. But God doesn't want His people to stay stuck in sadness. Once we have turned back to Him, He wants us to rejoice in His forgiveness and His goodness.\n\nThe joy of the Lord isn't just a happy feeling. It's a deep gladness that comes from knowing God and His faithfulness. That joy makes you strong, like a safe fortress, when life is hard.\n\nNotice that the celebration included sharing. True joy in God makes you want to include others, especially those in need.\n\nToday, celebrate God's goodness, and share your joy with someone else.",
+            "prayer": "Lord, thank You for forgiving me. Fill me with Your joy, make me strong in You, and help me share Your goodness."
+        },
+        {
+            "date": "",
+            "title": "Unless the Lord Builds",
+            "verseText": "Except the LORD build the house, they labour in vain that build it: except the LORD keep the city, the watchman waketh but in vain.",
+            "verseReference": "Psalm 127:1",
+            "reading": "This psalm teaches a simple truth. Unless the Lord builds the house, the builders work for nothing. Unless the Lord guards the city, the guards stay awake for nothing.\n\nThe house could mean a building, a family, or even God's temple. The point is the same: nothing lasts without God. You can work hard, plan carefully and stay up late, but if God isn't in it, it won't truly stand.\n\nThis doesn't mean you shouldn't work. Builders still build, and guards still guard. It means you work while trusting God, instead of worrying as if everything depends on you. The very next verse says that God gives rest to those He loves.\n\nThat's freeing. You don't have to carry the weight of making everything succeed. You do your part, and you trust God with the results.\n\nWhat are you building right now: a friendship, your schoolwork, a family, a dream? Invite God into it. Ask Him to be the builder, and rest in His care.",
+            "prayer": "Lord, be the builder of my life. Help me work hard, and trust You with the results."
+        },
+        {
+            "date": "",
+            "title": "Built on the Rock",
+            "verseText": "Therefore whosoever heareth these sayings of mine, and doeth them, I will liken him unto a wise man, which built his house upon a rock:",
+            "verseReference": "Matthew 7:24",
+            "reading": "At the end of His Sermon on the Mount, Jesus told a story about two builders. The wise man built his house on rock. The foolish man built on sand. When the storm came, with rain, floods and wind, the house on the rock stood firm, but the house on the sand fell with a great crash.\n\nWhat made the difference? Jesus explained that the wise builder is the one who hears His words and does them. The foolish one hears but doesn't do.\n\nBoth houses might have looked the same on a sunny day. The difference only showed in the storm. Storms come to every life: hard times, losses and temptations. What you've built your life on will show then.\n\nBuilding on the rock means building on Jesus: trusting Him and putting His words into practice, not just listening to them. It's not always the easiest way, but it's the way that lasts.\n\nToday, think of one thing Jesus teaches that you can put into practice. Build your life on Him.",
+            "prayer": "Jesus, You are my rock. Help me not only hear Your words but live by them, so my life stands firm."
+        },
+        {
+            "date": "",
+            "title": "A Rest Still Waits",
+            "verseText": "There remaineth therefore a rest to the people of God.",
+            "verseReference": "Hebrews 4:9",
+            "reading": "Hebrews looks back at God's people in the wilderness. God had promised them rest in a new land, but many never entered it because they didn't trust Him. And even when Israel did enter the land, it wasn't the final rest God had in mind. So the writer says that a Sabbath rest still remains for the people of God.\n\nThis rest is more than a day off. It's the deep peace of belonging to God now, and the perfect rest of being with Him forever.\n\nYou can begin to enjoy this rest today. When you trust Jesus, you stop trying to earn God's love by your own effort. You rest in what He has done for you. And one day, God will bring His people into a rest where there will be no more tiredness, struggle or sorrow.\n\nThe writer urges us to make every effort to enter that rest, which really means to keep trusting God and not give up.\n\nToday, rest in Jesus. Thank Him for the rest He gives now, and for the rest that is still to come.",
+            "prayer": "Lord, thank You for the rest I have in Jesus and the rest still waiting for me. Help me keep trusting You."
+        },
+        {
+            "date": "",
+            "title": "Jesus, the Cornerstone",
+            "verseText": "And are built upon the foundation of the apostles and prophets, Jesus Christ himself being the chief corner stone;",
+            "verseReference": "Ephesians 2:20",
+            "reading": "Paul wrote to people who had once felt like outsiders, far from God and His people. He told them they now belong to God's family. They are part of a building founded on the teaching of the apostles and prophets, with Jesus Christ Himself as the chief cornerstone.\n\nIn ancient buildings, the cornerstone was laid first. Every other stone was lined up by it. If the cornerstone was right, the whole building stood straight and strong.\n\nJesus is that cornerstone. He holds God's people together: people of every background, nation and language. Through Him, everyone who trusts Him is joined into one family and one building, where God lives by His Spirit.\n\nThat means you're not an outsider. You belong. And your life lines up with Jesus. When you measure your choices by Him, your life stands straight.\n\nYou also belong to everyone else in God's family. You're connected to believers all over the world and all through history.\n\nToday, thank God that you belong, and line up one choice with Jesus.",
+            "prayer": "Jesus, You are the cornerstone. Thank You for making me part of Your family. Help me line up my life with You."
+        },
+        {
+            "date": "",
+            "title": "Living Stones",
+            "verseText": "Ye also, as lively stones, are built up a spiritual house, an holy priesthood, to offer up spiritual sacrifices, acceptable to God by Jesus Christ.",
+            "verseReference": "1 Peter 2:5",
+            "reading": "Peter calls Jesus the living stone. People rejected Him, but God chose Him and treasures Him. Then Peter says that you, too, are living stones, being built into a spiritual house where God lives. And you are a holy priesthood, offering gifts to God through Jesus that please Him.\n\nA stone in a wall isn't on its own. It's joined to the stones around it and fits into the builder's plan. In the same way, God is building His people together into a home for Himself. You have a place in it, and no one else can fill it.\n\nAnd you are a priest. In the Old Testament, only certain people could serve as priests. Now, through Jesus, everyone who trusts Him can come near to God. The gifts you offer aren't animals. They are your praise, your prayers, your kindness and your whole life.\n\nThis is what Living Stones is all about. Every day, God is building you into something beautiful.\n\nToday, thank God for your place in His house, and offer Him your praise.",
+            "prayer": "Lord Jesus, thank You for making me a living stone in Your house. Build me up, and accept my life as my gift to You."
+        }
+    ]
+}
